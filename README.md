@@ -15,3 +15,4 @@ Ever since then, I knew I was going to be dogshit at this.
 
 ### Projects & Burdens
 * [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
+* [In-Production Visual Novel](https://github.com/oapl/) - Story and name won't be disclosed but like 90% of others, it's made in RenPy.
