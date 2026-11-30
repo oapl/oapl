@@ -6,4 +6,4 @@ _Ahh_, I remember it like it was yesterday.
 
 Ever since then, I knew I was going to be dogshit at this.
 
-<sub>Security+ Certified since 301, so watch your tone with me, bucko.</sub>
+<sub>• Security+ Certified since 301, so watch your tone with me, bucko.</sub>
