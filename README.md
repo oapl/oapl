@@ -8,4 +8,8 @@ Ever since then, I knew I was going to be dogshit at this.
 
 <hr>
 
-test
+### Ideas & Concepts I'm Exploring:
+* MeDaOb
+
+### On-Going Projects & Burdens
+* Luna
