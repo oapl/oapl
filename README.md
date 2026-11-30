@@ -1,6 +1,7 @@
 # I'm Opal 🥴
 
-**By Trade:** Systems Administrator &  Chef
+**By Trade:** Systems Administrator &  Chef 
+
 **By Birth Right:** Depressed, ADHD
 
 ### The BS I make or procrastinate:
