@@ -9,7 +9,7 @@ Ever since then, I knew I was going to be dogshit at this.
 <hr>
 
 ### Ideas & Concepts I'm Exploring:
-* MeDaOb
+* MeDaOb - Obfuscate as many local files as possible. Not intended for an average user of anything on the internet.
 
 ### On-Going Projects & Burdens
-* Luna
+* [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
