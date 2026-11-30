@@ -1,6 +1,6 @@
 # I'm Opal 🥴
 
-Systems Administrator · Chef · US Army Sergeant · VFW Post Commander
+By Trade: Systems Administrator &  Chef
 
 ### The BS I make or procrastinate:
 - PS99 Discord Bot (Luna) & PS99 Macros
