@@ -9,7 +9,7 @@ Ever since then, I knew I was going to be dogshit at this.
 <hr>
 
 ### Ideas & Concepts:
-* [MeDaObfuscation](https://github.com/oapl/MeDaObfuscation) - Obfuscate as many local files as possible. Not intended for an average user of anything on the internet. At it's core, it's mean as a deterrent and delayer not true protection in any sort - but if you want to be secured, you should cover all bases. Especially the human element with surprise confusion.
+* [MeDaObfuscation](https://github.com/oapl/MeDaObfuscation) - Obfuscate as many local files as possible. Not intended for an average user of anything on the internet. At it's core, it's meant as a deterrent and delayer not true protection in any sort - but if you want to be secured, you should cover all bases. Especially the human element with surprise confusion.
 * [Unnamed Karaoke Software](https://github.com/oapl/NoRepoYet) - There's effectively a oligopoly when it comes to software for creating karaoke tracks. And it's not even that good. So, I wanted to make my own karaoke track creation software with a bit more automation. The main software out there, I practiced, and could make a track in about 30-45 minutes. With inspired improvements and added features I can do it in about 10-15 minutes tops.
 
 
