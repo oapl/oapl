@@ -17,3 +17,5 @@ Ever since then, I knew I was going to be dogshit at this.
 * [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
 * [Codename: Eve](https://github.com/oapl/) - Story and name won't be disclosed but like 90% of others, it's made in RenPy.
 * [Codename: Nostos](https://github.com/oapl/) - Not sure what medium this will take but I had aspired to branch the story out into an RPG Maker styled-walking simulator to expand on a part of the story that gets basically time-lapsed forward for 10,000 years.
+* [Codename: Egg]()
+* [Codename: Villain]()
