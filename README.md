@@ -11,7 +11,7 @@ Ever since then, I knew I was going to be dogshit at this.
 ### Ideas & Concepts:
 * [MeDaObfuscation](https://github.com/oapl/MeDaObfuscation) - Obfuscate as many local files as possible. Not intended for an average user of anything on the internet. At it's core, it's meant as a deterrent and to delay not true protection in any sort - but if you want to be secured, you should cover all bases. Especially the human element with surprise confusion. Like pocket sand.
 * [Unnamed Karaoke Software](https://github.com/oapl/NoRepoYet) - There's effectively a oligopoly when it comes to software for creating karaoke tracks. And it's not even that good. So, I wanted to make my own karaoke track creation software with a bit more automation. The main software out there, I practiced, and could make a track in about 30-45 minutes. With inspired improvements and added features I can do it in about 10-15 minutes tops.
-
+* ROBLOX Account Monitor software? (lole new RAM) - Something to show the list of accounts, their uptime, and a status indicator in a simple way. Ideally a companion for a second monitor. Could build it into [LAM](https://github.com/oapl/LAM) but I'd also much prefer it be independent of itself.
 
 ### Projects & Burdens
 * [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
