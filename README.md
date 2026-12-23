@@ -3,15 +3,15 @@
 <hr>
 
 ### Projects: 50% chance they're 100% complete tbh
-[PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main) ~ An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
-[PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main) ~  Anything that is not a temporary event? Predefined through this framework.  
-[PS99 Booth Sniper](https://apokalypsys.com/) ~ Fuck Mitchell, get money.  
-[PS99 Rank Up Macro](https://apokalypsys.com/) ~ Progresses from Zone 15 to Last Zone, does quests along the way, and at the end.  
+[PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main): An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
+[PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main):  Anything that is not a temporary event? Predefined through this framework.  
+[PS99 Booth Sniper](https://apokalypsys.com/): Fuck Mitchell, get money.  
+[PS99 Rank Up Macro](https://apokalypsys.com/): Progresses from Zone 15 to Last Zone, does quests along the way, and at the end.  
 
-* 🌛 [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
-* 🐑 [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/) - The software has been depreciated for several years now, though still working. Just making my own additions I think would be more useful. I am asking other nerds for insights, but genuinely is just new features and modifications to the old that I found more useful.
-  
-* 🎤 [AWTH Karaoke Track Creator](https://apokalypsys.com/) - There's effectively a oligopoly when it comes to software for creating karaoke tracks. And it's not even that good. So, I wanted to make my own karaoke track creation software with a bit more automation. The main software out there, I practiced, and could make a track in about 30-45 minutes. With inspired improvements and added features I can do it in about 10-15 minutes tops.
+* [Luna](https://github.com/oapl/luna-bot): PS99 Discord Bot. Very gay.
+* [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/): Integrated features with Luna, so code is encrypted and private.
+
+* 🎤 [AWTH Karaoke Track Creator](https://apokalypsys.com/): The market for this is non-existent other than PowerKaraoke's "AI Karaoke Video Creator for Windows" which is very dated. I'm going to change that. More features, faster speeds, better quality. The bar is low honestly.
 
 
 ### Ideas & Concepts:
