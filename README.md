@@ -11,7 +11,7 @@
 [Luna](https://github.com/oapl/luna-bot): PS99 Discord Bot. Very gay.  
 [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/): Integrated features with Luna, so code is encrypted and private.  
   
-🎤 [AWTH Karaoke Track Creator](https://apokalypsys.com/): The market for this is non-existent other than PowerKaraoke's "AI Karaoke Video Creator for Windows" which is very dated. I'm going to change that. More features, faster speeds, better quality. The bar is low honestly.  
+[AWTH Karaoke Track Creator](https://apokalypsys.com/): The market for this is non-existent other than PowerKaraoke's "AI Karaoke Video Creator for Windows" which is very dated. I'm going to change that. More features, faster speeds, better quality. The bar is low honestly.  
 
 
 ### Ideas & Concepts:
