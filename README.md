@@ -4,9 +4,9 @@
 
 ### Projects: 50% chance they're 100% complete tbh
 * [PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main) ~ An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.
-* [PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main) ~ You make enough macros and you start to realize, you do the same things too much. This defines all of the repeatable tasks in the game, effectively. So anything that is not a temporary event? Can be done through the framework and is predefined.
-* 💎 [PS99 Booth Sniper](https://apokalypsys.com/) - 99% done, but the GUI keeps getting updated. Cycling it through OCR detection to strength confidence to an incredibly high and reliable margin before I release it to anyone. Also need to add many items that didn't have images that were pullable via the Big Games API.
-* 📈 [PS99 Rank Up Macro](https://apokalypsys.com/) - I haven't gotten to test if the Crystal Key method still works or not, or is possible, but a normal quest completing macro is being done anyway. Will also progress you from zones 25 (Tiki / Rebirth 1) to the last zone. 
+* [PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main) ~  This defines all of the repeatable tasks in the game, effectively. So anything that is not a temporary event? Predefined through this framework
+* [PS99 Booth Sniper](https://apokalypsys.com/) ~ Fuck Mitchell, get money.
+* [PS99 Rank Up Macro](https://apokalypsys.com/) ~ Progresses from Zone 15 to Last Zone, does quests along the way, and after you reach the end.
 
 * 🌛 [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
 * 🐑 [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/) - The software has been depreciated for several years now, though still working. Just making my own additions I think would be more useful. I am asking other nerds for insights, but genuinely is just new features and modifications to the old that I found more useful.
