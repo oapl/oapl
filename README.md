@@ -1,4 +1,4 @@
-## I'm Opal 🥴 Systems Administrator &  Chef
+## 🥴 Systems Administrator in the big 2026. _(I hate my life)_
 
 ### PROJECTS: _50% chance that they're 100% complete_
 [PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main): An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
