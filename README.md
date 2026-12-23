@@ -13,4 +13,4 @@
 
 <hr>
 
--# Not responsible for forcing your AI Agent to play random games on my websites and draining your tokens. Be human when automating.
+<small>Not responsible for forcing your AI Agent to play random games on my websites and draining your tokens. Be human when automating.</small>
