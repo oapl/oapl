@@ -19,7 +19,7 @@ Ever since then, I knew I was going to be dogshit at this.
 
 ### Ideas & Concepts:
 * [MeDaObfuscation](https://github.com/oapl/MeDaObfuscation) - Obfuscate as many local files as possible. Not intended for an average user of anything on the internet. At it's core, it's meant as a deterrent and to delay not true protection in any sort - but if you want to be secured, you should cover all bases. Especially the human element with surprise confusion. Like pocket sand.
-* [Discord Game parodying the Gambling Sites on ROBLOX]((https://apokalypsys.com/)? Idk. we'll see. I think something like this could get very big but obviously would have no stakes, and the lack of raw reward other than points and a leaderboard maybe would kill gambling addictions more than feed into them? Thinking on it still.
+* [Discord Game parodying the Gambling Sites on ROBLOX](https://apokalypsys.com/)? Idk. we'll see. I think something like this could get very big but obviously would have no stakes, and the lack of raw reward other than points and a leaderboard maybe would kill gambling addictions more than feed into them? Thinking on it still.
 </-- * [Codename: Eve](https://github.com/oapl/) - Story and name won't be disclosed but like 90% of others, it's made in RenPy.
 * [Codename: Nostos](https://github.com/oapl/) - Not sure what medium this will take, but was originally planned to be made in Game Maker Studio 2. I had aspired to branch the story out into an RPG Maker styled-walking simulator to expand on a part of the story that gets basically time-lapsed forward for 10,000 years.
 * [Codename: Egg]() - Pun filled game exploring a medieval times times spinoff of Excalibur. Sort of a tailored gimmick game for an old OC of mine named Shellby.
