@@ -6,7 +6,7 @@
 [PS99 Booth Sniper](https://apokalypsys.com/): Fuck Mitchell, get money.  
 [PS99 Rank Up Macro](https://apokalypsys.com/): Progresses from Zone 15 to Last Zone, does quests along the way, and at the end.  
 
-[Luna](https://github.com/oapl/luna-bot): PS99 Discord Bot. Very gay.  
+[Luna](https://github.com/oapl/luna-bot): Very gay.  
 [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/): Integrated features with Luna, so code is encrypted and private.  
   
 [AWTH Karaoke Track Creator](https://apokalypsys.com/): The market for this is non-existent other than PowerKaraoke's "AI Karaoke Video Creator for Windows" which is very dated. I'm going to change that. More features, faster speeds, better quality. The bar is low honestly.  
