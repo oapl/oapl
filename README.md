@@ -5,11 +5,11 @@
 ### Projects: 50% chance they're 100% complete tbh
 * [PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main)
 * [PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main)
-* [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
-* [LAM (fork of ROBLOX Account Manager)](https://apokalypsys.com/) - The software has been depreciated for several years now, though still working. Just making my own additions I think would be more useful. I am asking other nerds for insights, but genuinely is just new features and modifications to the old that I found more useful.
-* [PS99 Booth Sniper (Private Software)]() - 99% done, but the GUI keeps getting updated. Cycling it through OCR detection to strength confidence to an incredibly high and reliable margin before I release it to anyone. Also need to add many items that didn't have images that were pullable via the Big Games API.
-* [PS99 Rank Up Macro (Private Software)]() - I haven't gotten to test if the Crystal Key method still works or not, or is possible, but a normal quest completing macro is being done anyway. Will also progress you from zones 25 (Tiki / Rebirth 1) to the last zone. 
-* [Unnamed Karaoke Software]([https://github.com/oapl/NoRepoYet](https://apokalypsys.com/) - There's effectively a oligopoly when it comes to software for creating karaoke tracks. And it's not even that good. So, I wanted to make my own karaoke track creation software with a bit more automation. The main software out there, I practiced, and could make a track in about 30-45 minutes. With inspired improvements and added features I can do it in about 10-15 minutes tops.
+* 🌛 [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
+* 🐑 [LAM (fork of ROBLOX Account Manager)](https://apokalypsys.com/) - The software has been depreciated for several years now, though still working. Just making my own additions I think would be more useful. I am asking other nerds for insights, but genuinely is just new features and modifications to the old that I found more useful.
+* 💎 [PS99 Booth Sniper (Private Software)]() - 99% done, but the GUI keeps getting updated. Cycling it through OCR detection to strength confidence to an incredibly high and reliable margin before I release it to anyone. Also need to add many items that didn't have images that were pullable via the Big Games API.
+* 📈 [PS99 Rank Up Macro (Private Software)]() - I haven't gotten to test if the Crystal Key method still works or not, or is possible, but a normal quest completing macro is being done anyway. Will also progress you from zones 25 (Tiki / Rebirth 1) to the last zone. 
+* 🎤 [Unnamed Karaoke Software]([https://github.com/oapl/NoRepoYet](https://apokalypsys.com/) - There's effectively a oligopoly when it comes to software for creating karaoke tracks. And it's not even that good. So, I wanted to make my own karaoke track creation software with a bit more automation. The main software out there, I practiced, and could make a track in about 30-45 minutes. With inspired improvements and added features I can do it in about 10-15 minutes tops.
 
 
 ### Ideas & Concepts:
