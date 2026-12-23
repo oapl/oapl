@@ -3,10 +3,10 @@
 <hr>
 
 ### Projects: 50% chance they're 100% complete tbh
-[PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main) ~ An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.
-[PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main) ~  This defines all of the repeatable tasks in the game, effectively. So anything that is not a temporary event? Predefined through this framework
-[PS99 Booth Sniper](https://apokalypsys.com/) ~ Fuck Mitchell, get money.
-[PS99 Rank Up Macro](https://apokalypsys.com/) ~ Progresses from Zone 15 to Last Zone, does quests along the way, and after you reach the end.
+[PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main) ~ An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
+[PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main) ~  Anything that is not a temporary event? Predefined through this framework.  
+[PS99 Booth Sniper](https://apokalypsys.com/) ~ Fuck Mitchell, get money.  
+[PS99 Rank Up Macro](https://apokalypsys.com/) ~ Progresses from Zone 15 to Last Zone, does quests along the way, and at the end.  
 
 * 🌛 [Luna](https://github.com/oapl/luna-bot) - Discord Bot & Database hosted by me with some partial function aided through cloudflare workers.
 * 🐑 [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/) - The software has been depreciated for several years now, though still working. Just making my own additions I think would be more useful. I am asking other nerds for insights, but genuinely is just new features and modifications to the old that I found more useful.
