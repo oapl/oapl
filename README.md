@@ -1,6 +1,6 @@
 ## I'm Opal 🥴 Systems Administrator &  Chef
 
-### PROJECTS: 50% chance that they're 100% complete
+### PROJECTS: _50% chance that they're 100% complete_
 [PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main): An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
 [PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main):  Anything that is not a temporary event? Predefined through this framework.  
 [PS99 Booth Sniper](https://apokalypsys.com/): Fuck Mitchell, get money.  
