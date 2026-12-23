@@ -1,7 +1,5 @@
 ## I'm Opal 🥴 Systems Administrator &  Chef
 
-<hr>
-
 ### Projects: 50% chance they're 100% complete tbh
 [PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main): An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
 [PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main):  Anything that is not a temporary event? Predefined through this framework.  
@@ -13,6 +11,7 @@
   
 [AWTH Karaoke Track Creator](https://apokalypsys.com/): The market for this is non-existent other than PowerKaraoke's "AI Karaoke Video Creator for Windows" which is very dated. I'm going to change that. More features, faster speeds, better quality. The bar is low honestly.  
 
+<hr>
 
 ### Ideas & Concepts:
 * [MeDaObfuscation](https://github.com/oapl/MeDaObfuscation) - Obfuscate as many local files as possible. Not intended for an average user of anything on the internet. At it's core, it's meant as a deterrent and to delay not true protection in any sort - but if you want to be secured, you should cover all bases. Especially the human element with surprise confusion. Like pocket sand.  
