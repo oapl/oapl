@@ -1,10 +1,11 @@
 ## 🥴 Systems Administrator in the big 2026. _(I hate my life)_
 
 ### PROJECTS: _50% chance that they're 100% complete_
-[PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main): An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
-[PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main):  Anything that is not a temporary event? Predefined through this framework.  
 [Opal's Big Gay Booth Sniper](https://apokalypsys.com/booth-sniper): Fuck Mitchell, get money.  
 [PS99 Rank Up Macro](https://apokalypsys.com/): Progresses from Zone 15 to Last Zone, does quests along the way, and at the end.  
+
+[PS99 OCR](https://github.com/oapl/PS99-OCR/tree/main): An OCR tailored for the fonts Pet Sim uses specifically rather than a global interpreter.  
+[PS99 AHK Framework](https://github.com/oapl/PS99-OCR/tree/main):  Anything that is not a temporary event? Predefined through this framework.  
 
 [Luna](https://github.com/oapl/luna-bot): Very gay.  
 [LAM (private fork of ROBLOX Account Manager)](https://apokalypsys.com/): Integrated features with Luna, so code is encrypted and private.  
